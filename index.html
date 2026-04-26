@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sonic-Style Platformer Prototype</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --page-top: #2268c9;
+      --page-bottom: #4fc1ef;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      background: linear-gradient(to bottom, var(--page-top), var(--page-bottom));
+      font-family: "Trebuchet MS", Verdana, sans-serif;
+    }
+
+    canvas {
+      display: block;
+      width: min(100vw, calc(100vh * 1.42857));
+      height: auto;
+      max-height: 100vh;
+      image-rendering: pixelated;
+      image-rendering: crisp-edges;
+      background: #4cbcff;
+    }
+  </style>
+</head>
+<body>
+  <canvas id="game" width="320" height="224" aria-label="Sonic style platformer"></canvas>
+  <script>
+    window.SonicGame = window.SonicGame || {};
+  </script>
+  <script src="./physics.js"></script>
+  <script src="./art.js"></script>
+  <script src="./badnik.js"></script>
+  <script src="./level.js"></script>
+  <script src="./player.js"></script>
+  <script src="./game.js"></script>
+</body>
+</html>
